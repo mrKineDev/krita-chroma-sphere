@@ -1,0 +1,1 @@
+# krita-chroma-sphere
